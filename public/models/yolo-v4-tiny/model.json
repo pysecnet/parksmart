@@ -1,0 +1,44 @@
+{
+  "format": "graph-model",
+  "generatedBy": "2.4.0",
+  "convertedBy": "TensorFlow.js Converter v3.9.0",
+  "modelTopology": {
+    "node": [
+      {
+        "name": "serving_default_input:0",
+        "op": "Placeholder",
+        "attr": {
+          "dtype": {
+            "type": "DT_FLOAT"
+          },
+          "shape": {
+            "shape": {
+              "dim": [
+                {
+                  "size": "1"
+                },
+                {
+                  "size": "416"
+                },
+                {
+                  "size": "416"
+                },
+                {
+                  "size": "3"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "library": {},
+    "versions": {}
+  },
+  "weightsManifest": [
+    {
+      "paths": ["group1-shard1of1.bin"],
+      "weights": []
+    }
+  ]
+}
